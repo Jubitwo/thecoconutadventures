@@ -1,0 +1,173 @@
+{
+ "settings": {
+  "site_name": "The Coconut Adventures",
+  "tagline": "Touren in den Bergen, an Seen und auf Trails",
+  "footer": "Touren gehst du auf eigene Verantwortung. Prüfe Wetter, Verhältnisse und dein Können, bevor du startest.",
+  "logo": "",
+  "colors": {
+   "accent": "#2F45C5",
+   "sign": "#FFC21A"
+  },
+  "banner": {
+   "on": false,
+   "text": "",
+   "label": "",
+   "url": "",
+   "color": "sign",
+   "until": ""
+  },
+  "imprint": {
+   "name": "Julian Bickel",
+   "street": "",
+   "city": "88250 Weingarten",
+   "email": "julianbickel@gmx.de",
+   "phone": ""
+  },
+  "activities": [
+   {
+    "key": "wandern",
+    "name": "Wandern",
+    "icon": "boot",
+    "scale": "sac"
+   },
+   {
+    "key": "bergtour",
+    "name": "Bergtour",
+    "icon": "peak",
+    "scale": "sac"
+   },
+   {
+    "key": "klettersteig",
+    "name": "Klettersteig",
+    "icon": "carabiner",
+    "scale": "ferrata"
+   },
+   {
+    "key": "mtb",
+    "name": "MTB & Trails",
+    "icon": "bike",
+    "scale": "mtb"
+   },
+   {
+    "key": "trailrunning",
+    "name": "Trailrunning",
+    "icon": "run",
+    "scale": "sac"
+   },
+   {
+    "key": "skitour",
+    "name": "Skitour",
+    "icon": "ski",
+    "scale": "ski"
+   },
+   {
+    "key": "schneeschuh",
+    "name": "Schneeschuh",
+    "icon": "snow",
+    "scale": "snowshoe"
+   },
+   {
+    "key": "see",
+    "name": "Am See",
+    "icon": "lake",
+    "scale": ""
+   }
+  ],
+  "public": true,
+  "site_url": "https://jubitwo.github.io/thecoconutadventures/",
+  "tour_mail": "julianbickel@gmx.de"
+ },
+ "profile": {
+  "name": "Julian",
+  "tagline": "",
+  "avatar": "",
+  "accent": "",
+  "region": "",
+  "activities": [],
+  "season": "",
+  "company": "",
+  "dog": "",
+  "pace": "",
+  "blocks": [
+   {
+    "id": "ed55e6caeb",
+    "type": "traits",
+    "w": 12,
+    "bg": "none",
+    "align": "left",
+    "data": {
+     "title": "So bin ich unterwegs"
+    }
+   },
+   {
+    "id": "9feaa002f9",
+    "type": "posts",
+    "w": 12,
+    "bg": "none",
+    "align": "left",
+    "data": {
+     "title": "Meine Touren",
+     "kind": "tour",
+     "activity": "",
+     "count": "6",
+     "layout": "grid"
+    }
+   }
+  ]
+ },
+ "pages": [
+  {
+   "id": "c6b9a4771c",
+   "slug": "start",
+   "title": "Startseite",
+   "nav": false,
+   "visible": true,
+   "blocks": [
+    {
+     "id": "247fe9a1de",
+     "type": "hero",
+     "w": 12,
+     "bg": "none",
+     "align": "left",
+     "data": {
+      "title": "Raus. Rauf. Weitersagen.",
+      "text": "Touren in den Bergen, an Seen und auf Trails. Zum Nachmachen und Weitererzählen.",
+      "media": "",
+      "btn": "Touren entdecken",
+      "url": "/touren",
+      "btn2": "Tour vorschlagen",
+      "url2": "/vorschlagen",
+      "height": "l"
+     }
+    },
+    {
+     "id": "9426078537",
+     "type": "posts",
+     "w": 12,
+     "bg": "none",
+     "align": "left",
+     "data": {
+      "title": "Zuletzt unterwegs",
+      "kind": "tour",
+      "activity": "",
+      "count": "6",
+      "layout": "feature"
+     }
+    },
+    {
+     "id": "07ab059b91",
+     "type": "signpost",
+     "w": 12,
+     "bg": "none",
+     "align": "left",
+     "data": {
+      "title": "Wohin heute?",
+      "text": "Such dir aus, worauf du Lust hast."
+     }
+    }
+   ]
+  }
+ ],
+ "posts": [],
+ "media": {}
+}

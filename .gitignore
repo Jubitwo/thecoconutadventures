@@ -1,3 +1,4 @@
-/data/*
-!/data/.htaccess
+/hintergrund/data/*
+!/hintergrund/data/.htaccess
+node_modules
 .DS_Store
