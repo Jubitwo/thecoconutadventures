@@ -168,6 +168,85 @@
    ]
   }
  ],
- "posts": [],
- "media": {}
+ "posts": [
+  {
+   "id": "8db4d79cdb",
+   "kind": "tour",
+   "slug": "muttersberg-trailrun",
+   "published": "2026-12-25",
+   "updated": "2026-12-25",
+   "title": "Muttersberg Trailrun",
+   "summary": "Kurze, knackige Tour mit wunderschönem Panorama. Größtenteils läuft man auf abwechslungsreichen Pfaden, auf denen man berghoch an seiner Kondition und bergab super an seiner Technik arbeiten kann 👌🏻",
+   "cover": "194467022de81a6e5b931f4c",
+   "accent": "#0B7285",
+   "region": "Bludenz (Vorarlberg)",
+   "guest_name": "Coco",
+   "activity": "trailrunning",
+   "difficulty": 2,
+   "scale": "",
+   "km": 10.2,
+   "up": 790,
+   "down": 793,
+   "high": 1407,
+   "minutes": 117,
+   "seasons": [
+    "fruehling",
+    "sommer",
+    "herbst"
+   ],
+   "dog": "ja",
+   "tour_date": "2026-10-04",
+   "blocks": [
+    {
+     "id": "020937432d",
+     "type": "facts",
+     "w": 12,
+     "bg": "none",
+     "align": "left",
+     "data": {}
+    },
+    {
+     "id": "3f63f7aa48",
+     "type": "text",
+     "w": 12,
+     "bg": "none",
+     "align": "left",
+     "data": {
+      "html": ""
+     }
+    },
+    {
+     "id": "1ad9ceb934",
+     "type": "gpx",
+     "w": 12,
+     "bg": "none",
+     "align": "left",
+     "data": {
+      "media": "",
+      "title": "Strecke",
+      "download": true
+     }
+    },
+    {
+     "id": "dea6cac090",
+     "type": "gallery",
+     "w": 12,
+     "bg": "none",
+     "align": "left",
+     "data": {
+      "images": [],
+      "layout": "mosaic"
+     }
+    }
+   ]
+  }
+ ],
+ "media": {
+  "194467022de81a6e5b931f4c": {
+   "type": "image",
+   "ext": "jpg",
+   "w": 1500,
+   "h": 2000
+  }
+ }
 }
