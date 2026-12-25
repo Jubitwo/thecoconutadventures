@@ -1,0 +1,4 @@
+<section class="wrap narrow"><h1>Nachrichten</h1>
+<?php if (!$list): ?><div class="empty"><p>Noch keine Nachrichten. Damit dir jemand schreiben kann, schalte in deinem <a href="<?= e(url('konto/steckbrief')) ?>">Steckbrief</a> den Kontakt-Knopf ein.</p></div><?php else: ?>
+<ul class="rows"><?php foreach ($list as $c): ?><li<?= $c['unread'] ? ' class="new"' : '' ?>><?= avatar($c['with'], 'sm') ?><div class="rows-b"><strong><a href="<?= e(url('konto/nachrichten/' . $c['id'])) ?>"><?= e($c['with']['name']) ?></a><?= $c['unread'] ? ' <b class="count">' . $c['unread'] . '</b>' : '' ?></strong><span><?= $c['guest'] ? 'Gast: ' : '' ?><?= e(mb_strimwidth(str_replace("\n", ' ', (string) $c['last']), 0, 90, '…')) ?></span></div><span class="small"><?= de_date($c['updated']) ?></span></li><?php endforeach ?></ul>
+<?php endif ?></section>

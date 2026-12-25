@@ -1,0 +1,3 @@
+<div class="wrap head"><h1>Inhalte</h1></div>
+<div class="wrap"><nav class="sign-row" aria-label="Status"><?php foreach (['alle' => 'Alle', 'pending' => 'Vorschläge' . ($pending ? " ($pending)" : ''), 'published' => 'Veröffentlicht', 'rejected' => 'Abgelehnt', 'trash' => 'Papierkorb'] as $k => $t): ?><a class="chip" href="<?= e(url('admin/inhalte?status=' . $k)) ?>"<?= $s === $k ? ' aria-current="true"' : '' ?>><?= e($t) ?></a><?php endforeach ?></nav>
+<?= $list ? render_view('post_rows', ['list' => $list, 'back' => 'admin']) . pager($no, $pages) : '<div class="empty"><p>Hier ist gerade nichts.</p></div>' ?></div>

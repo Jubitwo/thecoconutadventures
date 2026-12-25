@@ -1,0 +1,7 @@
+<section class="wrap narrow rich"><h1>Impressum</h1>
+<?php $ok = $i['name'] && $i['street'] && $i['city'] && $i['email']; if (!$ok): ?><div class="note note-warn"><?= icon('note') ?><div><strong class="note-t">Noch nicht vollständig</strong><p>Die Angaben zum Betreiber werden noch ergänzt.</p></div></div><?php endif ?>
+<h2>Angaben gemäß § 5 DDG</h2><p><?= e($i['name'] ?: '[Name]') ?><br><?= e($i['street'] ?: '[Straße und Hausnummer]') ?><br><?= e($i['city'] ?: '[PLZ und Ort]') ?></p>
+<h2>Kontakt</h2><p>E-Mail: <?= $i['email'] ? '<a href="mailto:' . e($i['email']) . '">' . e($i['email']) . '</a>' : '[E-Mail-Adresse]' ?><?php if ($i['phone']): ?><br>Telefon: <?= e($i['phone']) ?><?php endif ?><?php if (setting('public')): ?><br><a href="<?= e(url('kontakt')) ?>">Kontaktformular</a><?php endif ?></p>
+<h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2><p><?= e($i['name'] ?: '[Name]') ?>, Anschrift wie oben</p>
+<h2>Inhalte von Mitgliedern und Gästen</h2><p>Touren und Beiträge stammen teilweise von Mitgliedern und Gästen. Vorschläge von Gästen werden vor der Veröffentlichung geprüft. Hinweise auf rechtswidrige oder falsche Inhalte nehmen wir über „Inhalt melden“ unter jeder Tour oder per E-Mail entgegen und prüfen sie zügig.</p>
+<h2>Bildnachweis</h2><p>Kartendarstellung: © OpenStreetMap-Mitwirkende, SRTM; Kartenstil: © OpenTopoMap (CC-BY-SA). Fotos und Videos: die jeweils genannten Verfasser.</p></section>

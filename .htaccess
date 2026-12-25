@@ -1,0 +1,9 @@
+# Falls die Domain auf diesen Ordner zeigt (statt auf "public"):
+# alles nach public/ leiten. app/ und data/ sind dadurch nie direkt erreichbar.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+<IfModule !mod_rewrite.c>
+Require all denied
+</IfModule>
